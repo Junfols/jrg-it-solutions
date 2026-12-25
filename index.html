@@ -1,0 +1,611 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JRG IT SOLUTIONS — Fast Fiber Internet, CCTV &amp; IT Services</title>
+  <meta name="description" content="One-stop IT solution delivering fast pure fiber optic internet, CCTV installation, web and software development, and 24/7 IT support for homes and businesses.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%231670d2'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%23ffffff' stroke-width='2'/%3E%3Cellipse cx='16' cy='16' rx='4' ry='9' fill='none' stroke='%23ffffff' stroke-width='1.8'/%3E%3Cline x1='7' y1='16' x2='25' y2='16' stroke='%23ffffff' stroke-width='1.8'/%3E%3C/svg%3E">
+</head>
+<body>
+  <!-- Header / Navigation -->
+  <header class="site-header" id="siteHeader">
+    <div class="container nav-inner">
+      <a href="#top" class="brand" id="brandLink" aria-label="Home">
+        <span class="brand-icon" aria-hidden="true">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9.5"/>
+            <path d="M2.5 12h19"/>
+            <path d="M12 2.5a14.5 14.5 0 0 1 0 19"/>
+            <path d="M12 2.5a14.5 14.5 0 0 0 0 19"/>
+            <path d="M4.6 7.5h14.8"/>
+            <path d="M4.6 16.5h14.8"/>
+          </svg>
+        </span>
+        <span class="brand-text" data-config="brandName">JRG IT SOLUTIONS</span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#services" class="nav-link">Services</a>
+        <a href="#plans" class="nav-link">Plans</a>
+        <a href="#testimonials" class="nav-link">Testimonials</a>
+        <a href="#activities" class="nav-link">Activities</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <a href="#contact" class="btn btn-primary nav-cta" id="navApplyBtn">
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="4" y="4" width="16" height="17" rx="2"/>
+            <path d="M9 2h6v4H9z"/>
+            <path d="m9 13 2 2 4-4"/>
+          </svg>
+          <span>Apply Now</span>
+        </a>
+        <button type="button" class="menu-toggle" id="menuToggle" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <div class="container mobile-drawer-inner">
+        <a href="#services" class="mobile-nav-link">Services</a>
+        <a href="#plans" class="mobile-nav-link">Internet Plans</a>
+        <a href="#testimonials" class="mobile-nav-link">Testimonials</a>
+        <a href="#activities" class="mobile-nav-link">Company Activities</a>
+        <a href="#contact" class="mobile-nav-link">Contact Us</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero-section">
+      <div class="hero-accent-orb" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy reveal">
+          <h1 class="hero-title" data-config="heroTitle">One-Stop IT Solution for Your Business</h1>
+          <p class="hero-lead">
+            <strong data-config="brandName">JRG IT SOLUTIONS</strong> Delivers
+            <span class="hero-highlight">Fast Internet, CCTV, Website and Software Development and Other IT Services</span>
+            — Plus 24/7 IT Support for Home and Office.
+          </p>
+          <div class="hero-actions">
+            <a href="#contact" class="btn btn-primary btn-lg" id="heroQuoteBtn">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+                <circle cx="9.5" cy="11.5" r=".6" fill="currentColor"/>
+                <circle cx="12.5" cy="11.5" r=".6" fill="currentColor"/>
+                <circle cx="15.5" cy="11.5" r=".6" fill="currentColor"/>
+              </svg>
+              <span>Get a Free Quote</span>
+            </a>
+            <a href="#plans" class="btn btn-ghost btn-lg" id="heroPlansBtn">
+              <span>View Fiber Plans</span>
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M5 12h14"/>
+                <path d="m13 5 7 7-7 7"/>
+              </svg>
+            </a>
+          </div>
+          <div class="hero-meta">
+            <div class="hero-meta-item">
+              <span class="meta-dot" aria-hidden="true"></span>
+              <span>Pure Fiber Optic</span>
+            </div>
+            <div class="hero-meta-item">
+              <span class="meta-dot" aria-hidden="true"></span>
+              <span>Unlimited Data</span>
+            </div>
+            <div class="hero-meta-item">
+              <span class="meta-dot" aria-hidden="true"></span>
+              <span>24/7 Local Support</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-profile reveal">
+          <div class="portrait-ring">
+            <img src="assets/ceo_portrait.jpg" alt="CEO and Owner Portrait" class="portrait-img" id="ceoPortrait">
+          </div>
+          <p class="portrait-caption" id="ceoCaption">JUAN DELA CRUZ — CEO / Owner</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Mission & Vision Section -->
+    <section class="mission-section" aria-labelledby="missionHeading">
+      <div class="mission-backdrop" aria-hidden="true"></div>
+      <div class="mission-scrim" aria-hidden="true"></div>
+      <div class="container">
+        <div class="mission-card reveal">
+          <h2 class="mission-title" id="missionHeading">
+            <svg class="heading-icon heading-icon-dark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="9.5"/>
+              <polygon points="16.24 7.76 14.12 14.12 7.76 16.24 9.88 9.88 16.24 7.76"/>
+            </svg>
+            <span>Mission &amp; Vision</span>
+          </h2>
+
+          <div class="mission-block">
+            <h3 class="mission-subtitle">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <circle cx="12" cy="12" r="9"/>
+                <circle cx="12" cy="12" r="5"/>
+                <circle cx="12" cy="12" r="1.5" fill="currentColor"/>
+              </svg>
+              <span>Mission</span>
+            </h3>
+            <p data-config="missionText">To empower local communities with world-class, reliable, and affordable technology—from pure fiber internet and CCTV, to digital transformation and IT support.</p>
+          </div>
+
+          <div class="mission-divider" aria-hidden="true"></div>
+
+          <div class="mission-block">
+            <h3 class="mission-subtitle">
+              <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M2 12s3.8-7 10-7 10 7 10 7-3.8 7-10 7-10-7-10-7z"/>
+                <circle cx="12" cy="12" r="3"/>
+              </svg>
+              <span>Vision</span>
+            </h3>
+            <p data-config="visionText">To be the region's leading technology partner, connecting homes and businesses to the future through innovation, integrity, and excellent service.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Our Services Section -->
+    <section class="section services-section" id="services" aria-labelledby="servicesHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" id="servicesHeading">
+            <svg class="heading-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+              <path d="M12 2l1.8 5.2L19 9l-5.2 1.8L12 16l-1.8-5.2L5 9l5.2-1.8L12 2zM19 15l.9 2.6L22.5 18.5l-2.6.9L19 22l-.9-2.6L15.5 18.5l2.6-.9L19 15z"/>
+            </svg>
+            <span>Our Services</span>
+          </h2>
+          <p class="section-subtitle">Fast, secure, and tailored for your needs.</p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M5 12.55a11 11 0 0 1 14.08 0"/>
+                <path d="M1.42 9a16 16 0 0 1 21.16 0"/>
+                <path d="M8.53 16.11a6 6 0 0 1 6.95 0"/>
+                <circle cx="12" cy="19.5" r="1.2" fill="currentColor" stroke="none"/>
+              </svg>
+            </div>
+            <h3>Internet Services</h3>
+            <p>Fiber, Wireless, and Broadband for Homes, Offices, and Enterprises.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="2.5" y="6" width="13.5" height="12" rx="2"/>
+                <path d="m16 10 5.5-3v10L16 14"/>
+              </svg>
+            </div>
+            <h3>CCTV Installation</h3>
+            <p>Full-site surveillance, mobile monitoring, and security integration.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="8 7 3 12 8 17"/>
+                <polyline points="16 7 21 12 16 17"/>
+                <line x1="13.8" y1="5" x2="10.2" y2="19"/>
+              </svg>
+            </div>
+            <h3>Web &amp; Software</h3>
+            <p>Web, Desktop, and Mobile apps for businesses and LGUs.</p>
+          </article>
+
+          <article class="service-card reveal">
+            <div class="service-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="6" y="6" width="12" height="12" rx="2"/>
+                <rect x="9.5" y="9.5" width="5" height="5" rx="0.5"/>
+                <path d="M9 2v4M15 2v4M9 18v4M15 18v4M2 9h4M2 15h4M18 9h4M18 15h4"/>
+              </svg>
+            </div>
+            <h3>IT Support</h3>
+            <p>PC repair, networking, servers, VoIP, data recovery, and more.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Internet Plans Section -->
+    <section class="section plans-section" id="plans" aria-labelledby="plansHeading">
+      <svg class="fiber-wave" viewBox="0 0 1440 360" fill="none" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M-20 270 C240 160, 420 340, 720 200 C1020 60, 1180 230, 1460 110" stroke="url(#fiberGrad1)" stroke-width="4" stroke-linecap="round"/>
+        <path d="M-20 185 C260 280, 500 95, 790 215 C1060 325, 1250 140, 1460 190" stroke="url(#fiberGrad2)" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="6 10"/>
+        <circle cx="315" cy="240" r="8" fill="#52b6f5" fill-opacity="0.32"/>
+        <circle cx="720" cy="200" r="10" fill="#1670d2" fill-opacity="0.22"/>
+        <circle cx="1125" cy="175" r="8" fill="#24bbff" fill-opacity="0.32"/>
+        <defs>
+          <linearGradient id="fiberGrad1" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#7fd0fc" stop-opacity="0.25"/>
+            <stop offset="0.5" stop-color="#1e88e5" stop-opacity="0.38"/>
+            <stop offset="1" stop-color="#5ec2f9" stop-opacity="0.2"/>
+          </linearGradient>
+          <linearGradient id="fiberGrad2" x1="0" y1="0" x2="1440" y2="0" gradientUnits="userSpaceOnUse">
+            <stop stop-color="#42a5f5" stop-opacity="0.15"/>
+            <stop offset="0.5" stop-color="#64b5f6" stop-opacity="0.32"/>
+            <stop offset="1" stop-color="#1565c0" stop-opacity="0.15"/>
+          </linearGradient>
+        </defs>
+      </svg>
+
+      <div class="container plans-content">
+        <div class="section-header reveal">
+          <h2 class="section-title" id="plansHeading">Internet Plans (Fiber Optic)</h2>
+          <p class="install-fee-note">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/>
+            </svg>
+            <span>One-time Installation Fee: <strong id="installFeeText">₱2,500</strong>.</span>
+          </p>
+        </div>
+
+        <div class="plans-grid" id="plansGrid">
+          <!-- Rendered cleanly by script.js from SITE_CONFIG.plans -->
+        </div>
+
+        <div class="cctv-banner reveal" role="note">
+          <div class="cctv-banner-text">
+            <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <rect x="2.5" y="6" width="13.5" height="12" rx="2"/>
+              <path d="m16 10 5.5-3v10L16 14"/>
+            </svg>
+            <span><strong>CCTV Installation:</strong> Pricing depends on camera/channel count &amp; site assessment.</span>
+          </div>
+          <button type="button" class="banner-action" id="cctvQuoteBtn">Get a free quote</button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Customer Testimonials Section -->
+    <section class="section testimonials-section" id="testimonials" aria-labelledby="testimonialsHeading">
+      <div class="container">
+        <div class="section-header reveal">
+          <h2 class="section-title" id="testimonialsHeading">
+            <svg class="heading-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2"/>
+              <circle cx="9" cy="7" r="4"/>
+              <path d="M22 21v-2a4 4 0 0 0-3-3.87"/>
+              <path d="M16 3.13a4 4 0 0 1 0 7.75"/>
+            </svg>
+            <span>Customer Testimonials</span>
+          </h2>
+          <p class="section-subtitle">Real feedback from satisfied home and business clients</p>
+        </div>
+
+        <div class="testimonial-carousel reveal" aria-roledescription="carousel" aria-label="Customer feedback">
+          <button type="button" class="carousel-btn carousel-prev" id="testimonialPrev" aria-label="Previous testimonial">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6"/>
+            </svg>
+          </button>
+
+          <div class="testimonial-viewport">
+            <div class="testimonial-track" id="testimonialTrack">
+              <!-- Populated by script.js -->
+            </div>
+          </div>
+
+          <button type="button" class="carousel-btn carousel-next" id="testimonialNext" aria-label="Next testimonial">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"/>
+            </svg>
+          </button>
+        </div>
+
+        <div class="carousel-dots" id="testimonialDots" role="tablist" aria-label="Testimonial slides"></div>
+      </div>
+    </section>
+
+    <!-- Company Activities Gallery -->
+    <section class="section activities-section" id="activities" aria-labelledby="activitiesHeading">
+      <div class="container">
+        <div class="gallery-shell reveal">
+          <div class="gallery-topbar">
+            <h2 class="gallery-title" id="activitiesHeading">
+              <svg class="icon-md" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <rect x="3" y="4" width="18" height="16" rx="2"/>
+                <circle cx="8.5" cy="9.5" r="1.5"/>
+                <path d="m21 15-4.5-4.5L7 20"/>
+              </svg>
+              <span>Company Activities</span>
+            </h2>
+
+            <div class="filter-bar" id="galleryFilters" role="group" aria-label="Filter activities">
+              <button type="button" class="filter-btn active" data-filter="all">All</button>
+              <button type="button" class="filter-btn" data-filter="fiber">Fiber Internet</button>
+              <button type="button" class="filter-btn" data-filter="cctv">CCTV</button>
+              <button type="button" class="filter-btn" data-filter="it">Software &amp; IT</button>
+            </div>
+          </div>
+
+          <div class="gallery-grid" id="galleryGrid">
+            <!-- Populated by script.js -->
+          </div>
+
+          <nav class="pagination" id="galleryPagination" aria-label="Gallery pages">
+            <!-- Populated by script.js -->
+          </nav>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Us Section -->
+    <section class="section contact-section" id="contact" aria-labelledby="contactHeading">
+      <div class="container">
+        <div class="contact-grid">
+          <div class="contact-form-wrap reveal">
+            <h2 class="contact-title" id="contactHeading">
+              <svg class="heading-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-9"/>
+                <path d="m3 10 9-7 9 7"/>
+                <path d="m3 10 9 6 9-6"/>
+              </svg>
+              <span>Contact Us</span>
+            </h2>
+
+            <form id="contactForm" class="contact-form" novalidate>
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="contactName" class="sr-only">Your Name</label>
+                  <input type="text" id="contactName" name="name" placeholder="Your Name" required autocomplete="name">
+                </div>
+                <div class="form-field">
+                  <label for="contactEmail" class="sr-only">Email Address</label>
+                  <input type="email" id="contactEmail" name="email" placeholder="Email Address" required autocomplete="email">
+                </div>
+              </div>
+
+              <div class="form-row">
+                <div class="form-field">
+                  <label for="contactPhone" class="sr-only">Contact Number</label>
+                  <input type="tel" id="contactPhone" name="phone" placeholder="Contact Number (+63 9XX XXX XXXX)" autocomplete="tel">
+                </div>
+                <div class="form-field">
+                  <label for="contactService" class="sr-only">Interested Service or Plan</label>
+                  <select id="contactService" name="service">
+                    <option value="">Select Service or Plan (Optional)</option>
+                    <option value="Fiber Plan ₱1,000 (Up to 25 Mbps)">Fiber Plan ₱1,000 — Up to 25 Mbps</option>
+                    <option value="Fiber Plan ₱1,500 (Up to 50 Mbps)">Fiber Plan ₱1,500 — Up to 50 Mbps</option>
+                    <option value="Fiber Plan ₱2,000 (Up to 100 Mbps)">Fiber Plan ₱2,000 — Up to 100 Mbps</option>
+                    <option value="Fiber Plan ₱2,500 (Up to 150 Mbps)">Fiber Plan ₱2,500 — Up to 150 Mbps</option>
+                    <option value="Fiber Plan ₱3,000 (Up to 200 Mbps)">Fiber Plan ₱3,000 — Up to 200 Mbps</option>
+                    <option value="Custom Enterprise / Business Plan">Custom Enterprise / Business Plan</option>
+                    <option value="CCTV Installation">CCTV Installation Quote</option>
+                    <option value="Web & Software Development">Web &amp; Software Development</option>
+                    <option value="IT Support & Networking">IT Support &amp; Networking</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="form-field">
+                <label for="contactMessage" class="sr-only">How can we help you?</label>
+                <textarea id="contactMessage" name="message" rows="4" placeholder="How can we help you? Include your barangay/municipality so we can check fiber coverage." required></textarea>
+              </div>
+
+              <button type="submit" class="btn btn-primary btn-block btn-lg" id="sendMessageBtn">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <line x1="22" y1="2" x2="11" y2="13"/>
+                  <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+                </svg>
+                <span>Send Message</span>
+              </button>
+
+              <div class="form-feedback" id="formFeedback" role="status" aria-live="polite" hidden></div>
+            </form>
+          </div>
+
+          <aside class="contact-info reveal" aria-label="Business contact information">
+            <div class="info-item">
+              <div class="info-label">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M21 10c0 7-9 13-9 13S3 17 3 10a9 9 0 0 1 18 0z"/>
+                  <circle cx="12" cy="10" r="3"/>
+                </svg>
+                <span>Office Address:</span>
+              </div>
+              <p data-config="mainOffice">Purok Sampaguita, Brgy. Poblacion, Your Municipality, Philippines 9100</p>
+            </div>
+
+            <div class="info-item">
+              <div class="info-label">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <rect x="4" y="2" width="16" height="20" rx="1"/>
+                  <path d="M9 22v-4h6v4M8 6h.01M16 6h.01M12 6h.01M8 10h.01M16 10h.01M12 10h.01M8 14h.01M16 14h.01M12 14h.01"/>
+                </svg>
+                <span>Branch Office:</span>
+              </div>
+              <p data-config="branchOffice">National Highway, Brgy. Central, Nearby Town, Philippines 9103</p>
+            </div>
+
+            <div class="info-item">
+              <div class="info-label">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/>
+                </svg>
+                <span>Contact:</span>
+              </div>
+              <p class="contact-lines">
+                <span id="contactPhones">+63 900 123 4567 | +63 900 987 6543</span>
+                <a href="mailto:info@jrgitsolutions.com" id="contactEmailLink">info@jrgitsolutions.com</a>
+              </p>
+            </div>
+
+            <div class="info-item">
+              <div class="info-label">
+                <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <path d="M5 12.55a11 11 0 0 1 14.08 0"/>
+                  <path d="M8.53 16.11a6 6 0 0 1 6.95 0"/>
+                  <circle cx="12" cy="19.5" r="1.2" fill="currentColor" stroke="none"/>
+                </svg>
+                <span>Coverage Areas:</span>
+              </div>
+              <p data-config="coverageSummary">Main Town, Coastal Barangays, Business District, and nearby municipalities.</p>
+            </div>
+
+            <div class="social-links" aria-label="Social media">
+              <a href="#contact" class="social-btn social-fb" id="socialFacebook" aria-label="Facebook">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M13.5 21v-8h2.7l.4-3h-3.1V8.1c0-.9.3-1.5 1.6-1.5h1.7V3.9c-.3 0-1.4-.1-2.6-.1-2.6 0-4.3 1.5-4.3 4.4V10H7v3h2.9v8h3.6z"/>
+                </svg>
+              </a>
+              <a href="#top" class="social-btn social-web" id="socialWebsite" aria-label="Website">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                  <circle cx="12" cy="12" r="9.5"/>
+                  <path d="M2.5 12h19"/>
+                  <path d="M12 2.5a14 14 0 0 1 0 19"/>
+                  <path d="M12 2.5a14 14 0 0 0 0 19"/>
+                </svg>
+              </a>
+              <a href="#contact" class="social-btn social-yt" id="socialYoutube" aria-label="YouTube">
+                <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+                  <path d="M22.5 7.2a2.8 2.8 0 0 0-2-2C18.7 4.7 12 4.7 12 4.7s-6.7 0-8.5.5a2.8 2.8 0 0 0-2 2C1 9 1 12 1 12s0 3 .5 4.8a2.8 2.8 0 0 0 2 2c1.8.5 8.5.5 8.5.5s6.7 0 8.5-.5a2.8 2.8 0 0 0 2-2C23 15 23 12 23 12s0-3-.5-4.8zM9.8 15.1V8.9l5.7 3.1-5.7 3.1z"/>
+                </svg>
+              </a>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="footerYear">2026</span> <span data-config="brandName">JRG IT SOLUTIONS</span>. All rights reserved.</p>
+      <a href="#top" class="back-to-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <!-- Lightbox Modal for Company Activities -->
+  <div class="lightbox" id="galleryLightbox" role="dialog" aria-modal="true" aria-labelledby="lightboxTitle" hidden>
+    <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+    <div class="lightbox-dialog">
+      <button type="button" class="lightbox-close" id="lightboxClose" aria-label="Close photo preview">&times;</button>
+      <figure class="lightbox-figure">
+        <div class="lightbox-media">
+          <button type="button" class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous photo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="15 18 9 12 15 6"/>
+            </svg>
+          </button>
+          <img id="lightboxImage" src="" alt="">
+          <button type="button" class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next photo">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <polyline points="9 18 15 12 9 6"/>
+            </svg>
+          </button>
+        </div>
+        <figcaption class="lightbox-caption">
+          <span id="lightboxTitle">Activity Photo</span>
+          <span id="lightboxCounter">1 / 8</span>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- Floating Live Chat Widget (Bottom Left) -->
+  <div class="chat-widget" id="chatWidget">
+    <section class="chat-panel" id="chatPanel" aria-label="Live chat support" hidden>
+      <header class="chat-header">
+        <div class="chat-header-title">
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <rect x="3" y="8" width="18" height="11" rx="3"/>
+            <path d="M12 4v4"/>
+            <circle cx="9" cy="13.5" r="1" fill="currentColor" stroke="none"/>
+            <circle cx="15" cy="13.5" r="1" fill="currentColor" stroke="none"/>
+          </svg>
+          <span id="chatHeaderTitle">JRG Live Chat</span>
+        </div>
+        <button type="button" class="chat-close" id="chatClose" aria-label="Close live chat">&times;</button>
+      </header>
+
+      <div class="chat-quick-replies" id="chatQuickReplies">
+        <button type="button" class="chip-btn" data-reply="plans">Plans</button>
+        <button type="button" class="chip-btn" data-reply="install">Install Fee</button>
+        <button type="button" class="chip-btn" data-reply="coverage">Coverage</button>
+        <button type="button" class="chip-btn" data-reply="apply">Apply</button>
+        <button type="button" class="chip-btn" data-reply="contact">Contact</button>
+        <button type="button" class="chip-btn" data-reply="messenger">Messenger</button>
+      </div>
+
+      <div class="chat-messages" id="chatMessages" role="log" aria-live="polite"></div>
+
+      <form class="chat-input-row" id="chatForm">
+        <label for="chatInput" class="sr-only">Type your message</label>
+        <input type="text" id="chatInput" placeholder="Type your message..." autocomplete="off">
+        <button type="submit" class="chat-send-btn" aria-label="Send message">
+          <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="22" y1="2" x2="11" y2="13"/>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"/>
+          </svg>
+        </button>
+      </form>
+    </section>
+
+    <button type="button" class="chat-launcher" id="chatLauncher" aria-label="Open live chat" aria-expanded="false" aria-controls="chatPanel">
+      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
+        <circle cx="9" cy="11.5" r=".7" fill="currentColor" stroke="none"/>
+        <circle cx="12" cy="11.5" r=".7" fill="currentColor" stroke="none"/>
+        <circle cx="15" cy="11.5" r=".7" fill="currentColor" stroke="none"/>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Compact Visitor Status Widget (Bottom Right, expands cleanly on click) -->
+  <div class="visitor-widget" id="visitorWidget">
+    <div class="visitor-details" id="visitorDetails" hidden>
+      <div class="visitor-row">
+        <span class="visitor-label">Total Visits</span>
+        <strong id="visitorTotal">3,142</strong>
+      </div>
+      <div class="visitor-row">
+        <span class="visitor-label"><span class="online-dot" aria-hidden="true"></span> Live Online</span>
+        <strong class="online-count" id="visitorOnline">2</strong>
+      </div>
+      <div class="visitor-row">
+        <span class="visitor-label">Service Area</span>
+        <strong id="visitorArea">Local Area</strong>
+      </div>
+      <p class="visitor-note">Demo counter — connect backend API for live stats.</p>
+    </div>
+    <button type="button" class="visitor-pill" id="visitorToggle" aria-expanded="false" aria-controls="visitorDetails">
+      <span class="online-dot" aria-hidden="true"></span>
+      <span id="visitorPillText">2 online · 3,142 visits</span>
+    </button>
+  </div>
+
+  <!-- Mobile Bottom CTA Bar -->
+  <div class="mobile-cta-bar" id="mobileCtaBar">
+    <a href="#contact" class="btn btn-primary btn-block">
+      <svg class="icon-sm" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <rect x="4" y="4" width="16" height="17" rx="2"/>
+        <path d="M9 2h6v4H9z"/>
+        <path d="m9 13 2 2 4-4"/>
+      </svg>
+      <span>Apply Now</span>
+    </a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
