@@ -1111,6 +1111,7 @@ button, input, textarea, select {
   align-items: center;
   justify-content: space-between;
   gap: 1rem;
+  padding-right: 4.75rem;
 }
 
 .footer-brand {

@@ -7,22 +7,21 @@ const SITE_CONFIG = {
   heroTitle: 'Practical technology built for real work.',
   heroLead:
     'JRG IT SOLUTIONS designs custom web and software platforms, repairs and maintains hardware, builds clean office networks, and delivers smart solar electronics—backed by direct local IT support.',
-  ownerName: 'Your Name Here',
+  ownerName: 'Jungie Rafols Gomez',
   ownerTitle: 'Founder & Lead IT Specialist',
   ownerBio:
-    'Direct accountability on every job—whether we are building a custom system for a local office, troubleshooting a mission-critical laptop, or wiring a clean business network.',
+    'Direct accountability on every job—whether we are building a custom system for a local office, troubleshooting a mission-critical laptop, or wiring a clean business network in Camiguin and beyond.',
   missionText:
     'To equip local businesses, LGUs, and households with reliable software, honest hardware servicing, structured networks, and practical smart energy solutions—without unnecessary complexity.',
   visionText:
     "To be the community's most trusted engineering partner for everyday technology—known for neat craftsmanship, transparent advice, and responsive long-term support.",
-  mainOffice: 'Purok Sampaguita, Brgy. Poblacion, Your Municipality, Philippines',
-  phones: ['+63 900 123 4567', '+63 900 987 6543'],
-  email: 'info@jrgitsolutions.com',
-  coverageSummary: 'Local on-site servicing & nationwide remote software/IT support.',
+  mainOffice: 'Bug-ong, Mambajao, Camiguin, Philippines',
+  phones: ['0956 459 6949'],
+  email: 'zemogz2015@gmail.com',
+  coverageSummary: 'Mambajao, Camiguin & nearby municipalities — plus nationwide remote software/IT support.',
   social: {
-    facebook: '#contact',
+    facebook: 'https://www.facebook.com/share/1FPpg2tPck/',
     website: '#top',
-    youtube: '#contact',
   },
   services: [
     {
@@ -148,7 +147,14 @@ function applyConfig() {
   });
 
   const phonesEl = document.getElementById('contactPhones');
-  if (phonesEl) phonesEl.textContent = SITE_CONFIG.phones.join(' | ');
+  if (phonesEl) {
+    phonesEl.innerHTML = SITE_CONFIG.phones
+      .map((num) => {
+        const clean = num.replace(/\s+/g, '').replace(/^0/, '+63');
+        return `<a href="tel:${clean}">${num}</a>`;
+      })
+      .join(' | ');
+  }
 
   const emailLink = document.getElementById('contactEmailLink');
   if (emailLink) {
@@ -159,9 +165,9 @@ function applyConfig() {
   const fb = document.getElementById('socialFacebook');
   const web = document.getElementById('socialWebsite');
   const yt = document.getElementById('socialYoutube');
-  if (fb) fb.href = SITE_CONFIG.social.facebook;
-  if (web) web.href = SITE_CONFIG.social.website;
-  if (yt) yt.href = SITE_CONFIG.social.youtube;
+  if (fb && SITE_CONFIG.social.facebook) fb.href = SITE_CONFIG.social.facebook;
+  if (web && SITE_CONFIG.social.website) web.href = SITE_CONFIG.social.website;
+  if (yt && SITE_CONFIG.social.youtube) yt.href = SITE_CONFIG.social.youtube;
 
   const yearEl = document.getElementById('footerYear');
   if (yearEl) yearEl.textContent = String(new Date().getFullYear());
